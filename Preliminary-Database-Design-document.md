@@ -28,7 +28,7 @@ Our database will mainly hold groceries as our primary data.
 - 1.2.2 There will be a market entity.
   - 1.2.1.2 Each market entity will have attributes such as address, distance from LMU, open hours, parking availability, membership, time from LMU by car, time from LMU by walking.
 
-## 1.3 – At least five examples of the type of data your database will provide to the user
+## 1.3 – Examples of the type of data from the database for the user
 - 1.3.1 If the user queries ‘cheese’ for grocery name, the database will output all the food with the word cheese in the name from all markets in the database. 
   - 1.3.1.1 Oreo Cheesecake will be one of the foods from the list of the data that the database outputs for the above query. 
 - 1.3.1.2 By default, each item displayed will have the following attributes: name, food category, market, is_vegetarian, refrigerated, brand, and price.
