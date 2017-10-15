@@ -54,7 +54,7 @@ The other table will be groceries which has information for the individual food 
 
 FOOD_ITEM
 
-| Grocery Index | Name | Food_Category | Brand | Market | Price | Is_Vegetarian | Is_Vegan | Is_Organic |
+| Food Index | Name | Food_Category | Brand | Market | Price | Is_Vegetarian | Is_Vegan | Is_Organic |
 |---|---|---|---|---|---|---|---|---|
 
 ## 1.5 – Complete Preliminary Entity-Relationship Diagram [ERD]
