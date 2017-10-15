@@ -45,25 +45,13 @@ Our database will mainly hold groceries as our primary data.
 
 We will have two tables. One of which is a market table to which has columns for name, location, distance, travel_time_by_walking, travel_time_by_car, travel_time_by_bike, and business_hours. 
 MARKET
-name
-address
-distance
-travel_time_by_walking
-travel_time_by_car
-travel_time_by_bike
-business_hours
+
+| Market Index | Name | Address | Distance | Travel_time_by_walking | Travel_time_by_car | Travel_time_by_bike | business_hours |
 
 The other table will be groceries which has information for the individual food products sold in these groceries. The columns will be, name, food_category, brand, market, price, is_vegetarian, is_vegan, and is_organic. 
 FOOD_ITEM
-name
-food_category
-brand
-market
-price
-is_vegetarian
-is_vegan
-is_organic
 
+| Name | Food_category | Brand | Market | Price | is_vegetarian | is_vegan | is_organic |
 
 ## 1.5 – Complete Preliminary Entity-Relationship Diagram [ERD]
 
