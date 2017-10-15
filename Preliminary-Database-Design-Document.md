@@ -59,5 +59,5 @@ FOOD_ITEM
 
 ## 1.5 – Complete Preliminary Entity-Relationship Diagram [ERD]
 
-![Preliminary ERD](CMSI-486-Project/Documentation/preliminary erd.png)
+![Preliminary ERD](https://github.com/jtorre39/CMSI-486-Project/blob/master/Documentation/preliminary%20erd.png)
 
