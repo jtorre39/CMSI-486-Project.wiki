@@ -1,4 +1,6 @@
-# 1.1 – Project description, database engine used, potential users, maybe some other stuff
+# 1.0 Preliminary Database Design document
+
+## 1.1 – Project Description, Database Engine, Potential Users
 - 1.1.1 Project Description
 We will be implementing a database which will store information of groceries from multiple markets. Our project will be built upon PostgreSQL for the database. The potential users include college students from LMU who are seeking to compare prices or see what sort of groceries are available at these markets. Initially, the user will be able to interact with the database through a command line interface. They will be able to query for grocery with the cheapest price from a specific market. They can also check to see if a specific market has a product they are searching for. The user will also be able to add detailed specifications to a query. For example, the user can query for the cheapest milk that is organic. We also have some crowdsourcing utility, as we can grant certain users permission to update the database if they find a certain item is missing, or if the price has changed. If time allows, we would like to implement a web-based interface for ease, accessibility, and appealing visual performance. 
 
@@ -19,7 +21,7 @@ Our database will be using a command line interface for the users to interact wi
     - 1.1.4.2.2 The web application will visually display the result of the query in a form of tables with rows.
     - 1.1.4.2.3 A user with appropriate authority will be able to click on a plus and minus button which represents add data and remove data within a database management interface.
 
-# 1.2 – Data description, generally what type of data will be stored
+## 1.2 – Data Description
 Our database will mainly hold groceries as our primary data.
 - 1.2.1 There will be a grocery entity.
   - 1.2.1.1 All sorts of groceries will be included, such as vegetables, meat, bread, dairy, juice, cheese, and much more.
@@ -28,7 +30,7 @@ Our database will mainly hold groceries as our primary data.
 - 1.2.2 There will be a market entity.
   - 1.2.1.2 Each market entity will have attributes such as address, distance from LMU, open hours, parking availability, membership, time from LMU by car, time from LMU by walking.
 
-# 1.3 – At least five examples of the type of data your database will provide to the user
+## 1.3 – At least five examples of the type of data your database will provide to the user
 - 1.3.1 If the user queries ‘cheese’ for grocery name, the database will output all the food with the word cheese in the name from all markets in the database. 
   - 1.3.1.1 Oreo Cheesecake will be one of the foods from the list of the data that the database outputs for the above query. 
 - 1.3.1.2 By default, each item displayed will have the following attributes: name, food category, market, is_vegetarian, refrigerated, brand, and price.
@@ -41,7 +43,8 @@ Our database will mainly hold groceries as our primary data.
   -1.3.5.1 The name and address attributes of the market will be displayed for the user. 
   - 1.3.5.2 The specific entity in the grocery table that matched with the user query will also be displayed to ensure it is the product the user had in mind.
 
-# 1.4 – A preliminary idea of the schema of the database including table descriptions and potential columns
+## 1.4 – Preliminary Schema
+
 We will have two tables. One of which is a market table to which has columns for name, location, distance, travel_time_by_walking, travel_time_by_car, travel_time_by_bike, and business_hours. 
 MARKET
 name
@@ -64,5 +67,5 @@ is_vegan
 is_organic
 
 
-# 1.5 – A complete preliminary Entity-Relationship Diagram [ERD] for the database [NOT hand-drawn, PLEASE!]
+## 1.5 – Complete Preliminary Entity-Relationship Diagram [ERD]
 
