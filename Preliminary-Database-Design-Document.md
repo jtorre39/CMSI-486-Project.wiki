@@ -1,4 +1,4 @@
-# 1.0 Preliminary Database Design document
+# 1.0 Preliminary Database Design Document
 
 
 ## 1.1 – Project Description, Database Engine, Potential Users
