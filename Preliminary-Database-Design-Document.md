@@ -38,7 +38,7 @@ Our database will mainly hold groceries as our primary data.
 - 1.3.3 If the user queries ‘jumbo’ for food name, ‘Egg’ for food category, and ‘Ralph’s’ for the market, then the database will output according result from the database. The result will only contain eggs from Ralph’s that have jumbo in the name of the product. 
 - 1.3.4 If a vegetarian user only wants organic food from Whole Foods and selects ‘True’ for is_vegetarian option, ‘Whole Foods’ for the marketplace, and ‘organic’ for the organic option, then the database will give appropriate data to the user. 
 - 1.3.5 If the user queries for which grocery has the lowest price for a specific product, the market which contains the lowest price for that name will be displayed.
-  -1.3.5.1 The name and address attributes of the market will be displayed for the user. 
+  - 1.3.5.1 The name and address attributes of the market will be displayed for the user. 
   - 1.3.5.2 The specific entity in the grocery table that matched with the user query will also be displayed to ensure it is the product the user had in mind.
 
 ## 1.4 – Preliminary Schema
