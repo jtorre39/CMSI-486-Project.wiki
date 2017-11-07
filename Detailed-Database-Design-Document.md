@@ -23,7 +23,7 @@ This section will discuss, project description, database engine used, potential 
 
 ## 2.2 – Data Dictionary
 
-- Market 
+### Market 
 The market entity contains general information about markets used in our database. This includes information that allows users to identify markets from one another and also has convenience information such as distance from the LMU campus and business hours.  
   - It has a market index to uniquely identify each individual market as a primary key. This will be an integer.
   - It has a market address to specify the location of the market since large grocery markets are usually chains. This will be a string value. 
@@ -34,7 +34,7 @@ The market entity contains general information about markets used in our databas
   - It has travel time by bike in minutes which is how long it takes from LMU to the market by bike or skateboarding. This will be a string value.
   - It has travel time by walking which is how long it takes from LMU to the market by walking. This will be string value.
 
-- Food
+### Food
 The food_item table contains details about individual grocery items to allow users to query for different kinds of foods in different specifications and the market to find each item at. This includes querying for price, querying for vegetarian options, querying for non-refrigerated items, etc.
   - It has food_index which is a primary integer key that uniquely identifies each food.
   - It has the food name which is in strings.
@@ -45,7 +45,7 @@ The food_item table contains details about individual grocery items to allow use
   - It has a is_organic attribute which would be boolean. It will be true when the food is organic and false when it is not.
   - It has a brand which will be a string value describing the brand of the food.
 
-- Sells
+### Sells
 This is a relation table which describes the relation between which market sells what food. It is linked through the indexes from each entity. 
   - It has a market index which is a foreign key from the Market entity.
   - It has a food index which is a foreign key from the Food entity.
