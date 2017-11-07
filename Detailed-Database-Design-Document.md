@@ -52,5 +52,5 @@ This is a relation table which describes the relation between which market sells
 
 ## 2.3 – Finalized ERD
 
-![Finalized ERD](https://github.com/jtorre39/CMSI-486-Project/blob/master/Documentation/Detailed_ERD.png)
+![Finalized ERD](https://github.com/jtorre39/CMSI-486-Project/blob/master/Documentation/detailed_erd.png)
 
