@@ -1,6 +1,8 @@
 # 2.0 Detailed Database Design Document
 
-## 2.1 – Project description, database engine used, potential users, maybe some other stuff
+## 2.1 – Project Details: Description, Engine, Users, Platform
+
+This section will discuss 2.1.1 Project description, 2.1.2 database engine used, 2.1.3 potential users, and 2.1.4 Application Platform.
 
 - 2.1.1 We will be implementing a database which will store information of groceries from multiple markets. Our project will be built upon PostgreSQL for the database. The potential users include college students from LMU who are seeking to compare prices or see what sort of groceries are available at these markets. Initially, the user will be able to interact with the database through a command line interface. They will be able to query for grocery with the cheapest price from a specific market. They can also check to see if a specific market has a product they are searching for. The user will also be able to add detailed specifications to a query. For example, the user can query for the cheapest milk that is organic. We also have some crowdsourcing utility, as we can grant certain users permission to update the database if they find a certain item is missing, or if the price has changed. If time allows, we would like to implement a web-based interface for ease, accessibility, and appealing visual performance. 
 
@@ -8,8 +10,9 @@
 
 - 2.1.3 As college students are known for being eternally strapped for cash, our project will be useful for LMU students seeking to get the exact grocery they want for their budget. Our project is relevant to only the LMU campus as it will only include data gathered from the nearby groceries.
   - 2.1.3.1 The purpose of our database is to help students from LMU check groceries and their information. 
-- 2.1.4 Application Platform
-Our database will be using a command line interface for the users to interact with our data. However, we will be able to implement a web application in the future depending on the remaining time in the semester.
+
+- 2.1.4 Our database will be using a command line interface for the users to interact with our data. However, we will be able to implement a web application in the future depending on the remaining time in the semester.
+
   - 2.1.4.1 The user can interact with the database through the command line.
     - 2.1.4.1.1 Any user will be able to query data from the database using keywords.
     - 2.1.4.1.2 Users with specific authority will be able to add and remove data from the database. 
@@ -18,9 +21,8 @@ Our database will be using a command line interface for the users to interact wi
     - 2.1.4.2.2 The web application will visually display the result of the query in a form of tables with rows.
     - 2.1.4.2.3 A user with appropriate authority will be able to click on a plus and minus button which represents add data and remove data within a database management interface.
 
-
-## 2.2 – Data Dictionary, meaning a bullet list of the final tables/columns with a complete description of each
-## 2.3 – A complete finalized Entity-Relationship Diagram [ERD] for the database [NOT hand-drawn, PLEASE!]
+## 2.2 – Data Dictionary
+## 2.3 – Finalized ERD
 
 ![Finalized ERD](https://github.com/jtorre39/CMSI-486-Project/blob/master/Documentation/Detailed_ERD.png)
 
