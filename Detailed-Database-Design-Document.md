@@ -3,10 +3,10 @@
 ## 2.1 – Project Details: Description, Engine, Users, Platform
 
 This section will discuss
---2.1.1 Project description
---2.1.2 database engine used
---2.1.3 potential users
---2.1.4 Application Platform
+- 2.1.1 Project description
+- 2.1.2 database engine used
+- 2.1.3 potential users
+- 2.1.4 Application Platform
 
 - 2.1.1 We will be implementing a database which will store information of groceries from multiple markets. Our project will be built upon PostgreSQL for the database. The potential users include college students from LMU who are seeking to compare prices or see what sort of groceries are available at these markets. Initially, the user will be able to interact with the database through a command line interface. They will be able to query for grocery with the cheapest price from a specific market. They can also check to see if a specific market has a product they are searching for. The user will also be able to add detailed specifications to a query. For example, the user can query for the cheapest milk that is organic. We also have some crowdsourcing utility, as we can grant certain users permission to update the database if they find a certain item is missing, or if the price has changed. If time allows, we would like to implement a web-based interface for ease, accessibility, and appealing visual performance. 
 
