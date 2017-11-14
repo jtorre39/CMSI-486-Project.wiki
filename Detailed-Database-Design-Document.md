@@ -47,6 +47,7 @@ The food_item table contains details about individual grocery items to allow use
 
 ### Sells
 This is a relation table which describes the relation between which market sells what food. It is linked through the indexes from each entity. 
+  - It has a sells index.
   - It has a market index which is a foreign key from the Market entity.
   - It has a food index which is a foreign key from the Food entity.
 
