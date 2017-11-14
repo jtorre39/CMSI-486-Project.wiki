@@ -29,7 +29,7 @@ The market entity contains general information about markets used in our databas
   - It has a market address to specify the location of the market since large grocery markets are usually chains. This will be a string value. 
   - It has a market name (Ralph’s and Whole Foods as an example). This will be a string value.
   - It has business hours for each day of the week of the market. This will be a string value.
-  - It has a distance attribute which is the distance between LMU and the market location in miles. This will be an integer value.
+  - It has a distance attribute which is the distance between LMU and the market location in miles. This will be a double precision value.
   - It has travel time by car which is how long it takes from LMU to the market by car. This will be an integer value.
   - It has travel time by bike in minutes which is how long it takes from LMU to the market by bike or skateboarding. This will be an integer value.
   - It has travel time by walking which is how long it takes from LMU to the market by walking. This will be an integer value.
