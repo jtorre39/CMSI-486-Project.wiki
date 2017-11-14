@@ -29,15 +29,15 @@ The market entity contains general information about markets used in our databas
   - It has a market address to specify the location of the market since large grocery markets are usually chains. This will be a string value. 
   - It has a market name (Ralph’s and Whole Foods as an example). This will be a string value.
   - It has business hours for each day of the week of the market. This will be a string value.
-  - It has a distance attribute which is the distance between LMU and the market location in miles. This will be a string value.
-  - It has travel time by car which is how long it takes from LMU to the market by car. This will be a string value.
-  - It has travel time by bike in minutes which is how long it takes from LMU to the market by bike or skateboarding. This will be a string value.
-  - It has travel time by walking which is how long it takes from LMU to the market by walking. This will be string value.
+  - It has a distance attribute which is the distance between LMU and the market location in miles. This will be an double precision value.
+  - It has travel time by car which is how long it takes from LMU to the market by car. This will be a double precision value.
+  - It has travel time by bike in minutes which is how long it takes from LMU to the market by bike or skateboarding. This will be a double precision value.
+  - It has travel time by walking which is how long it takes from LMU to the market by walking. This will be double precision value.
 
 ### Food
 The food_item table contains details about individual grocery items to allow users to query for different kinds of foods in different specifications and the market to find each item at. This includes querying for price, querying for vegetarian options, querying for non-refrigerated items, etc.
   - It has food_index which is a primary integer key that uniquely identifies each food.
-  - It has the food name which is in strings.
+  - It has the food name which is in string.
   - It has a food category such as vegetable, meat, dairy, bread.. Etc. This will be a string value.
   - It has price which is the price value of the food item in US value. This is integer.
   - It has a is_vegan attribute which would be boolean. It will be true when the food is vegan and false when it is not. 
