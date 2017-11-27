@@ -1,8 +1,9 @@
 # 2.0 Detailed Database Design Document
 
-## 2.1 – Project Details: Description, Engine, Users, Platform
+## 2.1 – Project Details: Description, Engine, Users, Platform, Query
 
 This section will discuss, project description, database engine used, potential users and application platform.
+In addition, there will be example queries that can be performed on the database.
 
 - 2.1.1 We will be implementing a database which will store information of groceries from multiple markets. Our project will be built upon PostgreSQL for the database. The potential users include college students from LMU who are seeking to compare prices or see what sort of groceries are available at these markets. Initially, the user will be able to interact with the database through a command line interface. They will be able to query for grocery with the cheapest price from a specific market. They can also check to see if a specific market has a product they are searching for. The user will also be able to add detailed specifications to a query. For example, the user can query for the cheapest milk that is organic. We also have some crowdsourcing utility, as we can grant certain users permission to update the database if they find a certain item is missing, or if the price has changed. If time allows, we would like to implement a web-based interface for ease, accessibility, and appealing visual performance. 
 
@@ -20,6 +21,20 @@ This section will discuss, project description, database engine used, potential 
     - 2.1.4.2.1 The web application will include a search bar and detailed search options for the user to query desired data.
     - 2.1.4.2.2 The web application will visually display the result of the query in a form of tables with rows.
     - 2.1.4.2.3 A user with appropriate authority will be able to click on a plus and minus button which represents add data and remove data within a database management interface.
+
+- 2.1.5 These are example queries that can be performed on the database through the command prompt.
+  - 2.1.5.1 Returns open hours of Whole Foods from the market table.
+    - SELECT business_hours FROM Market WHERE name='Whole Foods Market';
+  - 2.1.5.2 Returns names of all the pastries in the food database from all markets.
+    - SELECT name FROM Food WHERE food_category = 'Pastry';
+  - 2.1.5.3 Returns information about jumbo egg from a specific market.
+    - SELECT * FROM Food WHERE category ='Egg' AND name='*jumbo*' AND market_index = 1;
+  - 2.1.5.4 Returns only organic and vegetarian food from a specific market. 
+    - SELECT * FROM Food WHERE market_index=2 AND organic=True AND vegetarian= True;
+  - 2.1.5.5 Returns cheddar cheese with lowest price.
+    - SELECT MIN(Price) FROM Food WHERE name='chedder';
+
+
 
 ## 2.2 – Data Dictionary
 
@@ -46,10 +61,11 @@ The food_item table contains details about individual grocery items to allow use
   - It has a brand which will be a string value describing the brand of the food.
 
 ### Sells
-This is a relation table which describes the relation between which market sells what food. It is linked through the indexes from each entity. 
+This is a relationship which describes the relation between which market sells what food. It is linked through the indexes from each entity. 
   - It has a sells index.
   - It has a market index which is a foreign key from the Market entity.
   - It has a food index which is a foreign key from the Food entity.
+  - It is a many to many relationship.
 
 ## 2.3 – Finalized ERD
 
