@@ -29,10 +29,10 @@ In addition, there will be example queries that can be performed on the database
     - SELECT name FROM Food WHERE food_category = 'Pastry';
   - 2.1.5.3 Returns information about jumbo egg from a specific market.
     - SELECT * FROM Food WHERE category ='Egg' AND name='*jumbo*' AND market_index = 1;
-  - 2.1.5.4 Returns only organic and vegetarian food from a specific market. 
+  - 2.1.5.4 Returns only is_organic and is_vegetarian food from a specific market. 
     - SELECT * FROM Food WHERE market_index=2 AND organic=True AND vegetarian= True;
   - 2.1.5.5 Returns cheddar cheese with lowest price.
-    - SELECT MIN(Price) FROM Food WHERE name='chedder';
+    - SELECT * FROM Food WHERE name = "Cheddar" AND price = (SELECT MIN(price) FROM Food WHERE name = "Cheddar");
 
 
 
