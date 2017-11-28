@@ -26,9 +26,9 @@ In addition, there will be example queries that can be performed on the database
   - 2.1.5.1 Returns open hours of Whole Foods from the market table.
     - SELECT business_hours FROM Market WHERE name='Whole Foods Market';
   - 2.1.5.2 Returns names of all the pastries in the food database from all markets.
-    - SELECT name FROM Food WHERE food_category = 'Pastry';
+    - SELECT name FROM Food WHERE food_category = 'pastry';
   - 2.1.5.3 Returns information about jumbo egg from a specific market.
-    - SELECT * FROM Food WHERE category ='Egg' AND name='*jumbo*' AND market_index = 1;
+    - SELECT * FROM Food WHERE category ='egg' AND name='*jumbo*' AND market_index = 1;
   - 2.1.5.4 Returns only is_organic and is_vegetarian food from a specific market. 
     - SELECT * FROM Food WHERE market_index=2 AND organic=True AND vegetarian= True;
   - 2.1.5.5 Returns cheddar cheese with lowest price.
