@@ -32,7 +32,7 @@ In addition, there will be example queries that can be performed on the database
   - 2.1.5.4 Returns only organic and vegetarian food from a specific market. 
     - SELECT * FROM Food WHERE market_index=2 AND is_organic=True AND is_vegetarian= True;
   - 2.1.5.5 Returns cheddar cheese with lowest price.
-    - SELECT * FROM Food WHERE name = 'Cheddar' AND price = (SELECT MIN(price) FROM Food WHERE name = 'Cheddar);
+    - SELECT * FROM Food WHERE name = 'Cheddar' AND price = (SELECT MIN(price) FROM Food WHERE name = 'Cheddar');
 
 
 
