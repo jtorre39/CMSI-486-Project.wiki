@@ -71,3 +71,61 @@ This is a relationship which describes the relation between which market sells w
 
 ![Finalized ERD](https://github.com/jtorre39/CMSI-486-Project/blob/master/Documentation/detailed_erd.png)
 
+## 2.4 - User Guide
+
+The most recent installation of PostGreSQL is necessary. This project was written with PostGreSQL 10.0. You can find installations at its website: https://www.postgresql.org/
+
+Additionally, clone our repository.
+
+```bash
+git clone https://github.com/jtorre39/CMSI-486-Project.git
+```
+
+
+First a database cluster must be initialized. Create a directory and navigate to this directory using your favorite command line interface. 
+
+```bash
+initdb -D path_to_created_directory
+```
+
+
+
+After initializing the database cluster, start a PostGreSQL server.
+
+```bash
+postgres -D path_to_created_directory
+```
+
+The server will now be running on that command line interface instance. Leave it open and open a new instance of a command line interface.
+
+In the new command line interface instance navigate to the previously created directory, create a database user that uses the current user as its name. 
+
+```bash
+createdb
+```
+
+
+
+Now we will log into the server and database.
+
+```bash
+psql -h localhost
+```
+
+
+Finally, we will run the SQL scripts to populate the database in the same interface where you ran the previous command.
+
+```bash
+\i 'path_of_repo/CMSI-486-Project/SQL/Make_Tables.sql'
+
+\i 'path_of_repo/CMSI-486-Project/SQL/Populate_Food_Table.sql'
+
+\i 'path_of_repo/CMSI-486-Project/SQL/Populate_Food_Table_2.sql'
+
+\i 'path_of_repo/CMSI-486-Project/SQL/Populate_Market_Table.sql'
+```
+
+
+
+
+
